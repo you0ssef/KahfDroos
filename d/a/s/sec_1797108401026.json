@@ -1,0 +1,22 @@
+{
+  "id": "sec_1797108401026",
+  "title": "مبـــــاشر",
+  "type": "live",
+  "videoIds": [],
+  "playlists": [],
+  "liveStreams": [
+    {
+      "id": "live_1797109041377",
+      "title": "قناة القرآن الكريم",
+      "thumbnail": "https://t4.ftcdn.net/jpg/02/88/99/73/360_F_288997372_9frxBsraRjv0zhzFeqEJ6rbqDJVBtfYt.jpg",
+      "url": "https://www.youtube.com/watch?v=IsJTAdC3-Jw"
+    },
+    {
+      "id": "live_1797109232586",
+      "title": "فيديو",
+      "thumbnail": "https://i.ytimg.com/an_webp/Jks2BkVLUuQ/mqdefault_6s.webp?du=3000&sqp=CJCg9tgG&rs=AOn4CLDpxr0a1dsqw3sw1S5iUKbS8f13AA",
+      "url": "https://www.youtube.com/watch?v=IsJTAdC3-Jw"
+    }
+  ],
+  "showMore": false
+}
