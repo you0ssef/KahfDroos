@@ -4,7 +4,7 @@
 
 ### حول هذه السياسة
 
-توضح هذه السياسة كيف يعمل تطبيق كهف دروس، وما البيانات التي يتعامل معها، وكيف نستخدم خدمات YouTube والخدمات الخارجية. قد نحدّث هذا النص عند تغيير التطبيق أو طريقة تقديم المحتوى.
+توضح هذه السياسة كيف يعمل تطبيق Kahf Droos، وما البيانات التي يتعامل معها، وكيف نستخدم خدمات YouTube والخدمات الخارجية. قد نحدّث هذا النص عند تغيير التطبيق أو طريقة تقديم المحتوى.
 
 ### البيانات التي لا نجمعها
 
@@ -12,7 +12,7 @@
 
 ### الإعدادات والبيانات المحلية
 
-تُحفظ اللغة وجودة الصور والتشغيل التلقائي والاهتزازات والعناصر التي تختار حفظها على جهازك. هذه البيانات مخصصة لتجربة التطبيق ولا تُرسل إلينا كبيانات حساب.
+تُحفظ اللغة وجودة الصور والتشغيل التلقائي والاهتزازات وسجل المشاهدة (تقدم متابعة الدروس) والعناصر التي تختار حفظها على جهازك. هذه البيانات مخصصة لتجربة التطبيق ولا تُرسل إلينا كبيانات حساب.
 
 ### YouTube والمحتوى المعروض
 
@@ -20,7 +20,7 @@
 
 ### الخدمات الخارجية والاتصالات
 
-قد يتصل التطبيق بخدمات YouTube وGoogle وGitHub لتوفير المحتوى والبيانات. قد ترى هذه الخدمات عنوان IP ومعلومات الاتصال المعتادة اللازمة للطلب، وتخضع المعالجة لسياساتها الخاصة.
+قد يتصل التطبيق بخدمات YouTube وGoogle وGitHub وUpstash لتوفير المحتوى والبيانات، كما يتحقق دورياً من تحديثات الإصدار عبر GitHub Releases كل 24 ساعة دون إرسال أي بيانات شخصية. قد ترى هذه الخدمات عنوان IP ومعلومات الاتصال المعتادة اللازمة للطلب، وتخضع المعالجة لسياساتها الخاصة.
 
 ### بيانات المحتوى والتحديثات
 
@@ -46,7 +46,7 @@ The app does not require an account or Google or YouTube sign-in, and we do not 
 
 ### Local settings and data
 
-Language, image quality, autoplay, haptics, and saved items are stored on your device. This data supports your app experience and is not sent to us as account data.
+Language, image quality, autoplay, haptics, watch history (playback progress), and saved items are stored on your device. This data supports your app experience and is not sent to us as account data.
 
 ### YouTube and displayed content
 
@@ -54,7 +54,7 @@ The app displays public metadata and links and plays content through the officia
 
 ### External services and network requests
 
-The app may contact YouTube, Google, and GitHub to provide content and data. Those services may receive your IP address and normal request information, subject to their own policies.
+The app may contact YouTube, Google, GitHub, and Upstash to provide content and data, and periodically checks for app updates via GitHub Releases every 24 hours without sending personal data. Those services may receive your IP address and normal request information, subject to their own policies.
 
 ### Content data and updates
 
