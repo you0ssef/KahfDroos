@@ -32,7 +32,7 @@ Kahf Droos تطبيق تعليمي غير ربحي ينظم الدروس الع�
 
 ### تواصل معنا
 
-creators@kahfdroos.app
+you0dev.contact@gmail.com
 
 ## English
 
@@ -66,4 +66,4 @@ If you own or are authorized to represent a channel and want it or a specific vi
 
 ### Contact us
 
-creators@kahfdroos.app
+you0dev.contact@gmail.com
