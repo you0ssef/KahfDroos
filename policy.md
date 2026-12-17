@@ -20,11 +20,11 @@
 
 ### الخدمات الخارجية والاتصالات
 
-قد يتصل التطبيق بخدمات YouTube وGoogle وGitHub وUpstash لتوفير المحتوى والبيانات، كما يتحقق دورياً من تحديثات الإصدار عبر GitHub Releases كل 24 ساعة دون إرسال أي بيانات شخصية. قد ترى هذه الخدمات عنوان IP ومعلومات الاتصال المعتادة اللازمة للطلب، وتخضع المعالجة لسياساتها الخاصة.
+قد يتصل التطبيق بخدمات YouTube API Services وGoogle وGitHub وUpstash (لإحصاء المستخدمين النشطين بشكل عام دون تخزين أي بيانات شخصية أو ملفات تعريف)، كما يتحقق دورياً من تحديثات الإصدار عبر GitHub Releases كل 24 ساعة دون إرسال أي بيانات شخصية. قد ترى هذه الخدمات عنوان IP ومعلومات الاتصال المعتادة اللازمة للطلب، وتخضع المعالجة لسياساتها الخاصة.
 
 ### بيانات المحتوى والتحديثات
 
-قد تُخزن بيانات وصفية عامة مثل العناوين والمعرّفات والوصف والتواريخ والصور المصغرة والروابط ضمن ملفات البيانات. لا تُخزن نسخ الفيديو نفسها، وقد تتغير البيانات عندما تتغير حالة المحتوى على YouTube.
+قد تُخزن بيانات وصفية عامة مثل العناوين والمعرّفات والوصف والتواريخ والصور المصغرة والروابط ضمن ملفات البيانات، ويتم تحديثها بشكل دوري في أقل من 30 يوماً. لا تُخزن نسخ الفيديو نفسها، وقد تتغير البيانات عندما تتغير حالة المحتوى على YouTube.
 
 ### حقوق المستخدم وصاحب المحتوى
 
@@ -32,7 +32,10 @@
 
 ### الروابط الرسمية
 
-يمكنك مراجعة شروط YouTube وسياسة خصوصية Google من الروابط الموجودة أسفل هذه الصفحة.
+- شروط YouTube: https://www.youtube.com/t/terms
+- سياسة خصوصية Google: https://policies.google.com/privacy
+
+آخر تحديث: ديسمبر 2026
 
 ## English
 
@@ -54,11 +57,11 @@ The app displays public metadata and links and plays content through the officia
 
 ### External services and network requests
 
-The app may contact YouTube, Google, GitHub, and Upstash to provide content and data, and periodically checks for app updates via GitHub Releases every 24 hours without sending personal data. Those services may receive your IP address and normal request information, subject to their own policies.
+The app may contact YouTube API Services, Google, GitHub, and Upstash (to count active users anonymously without storing personal data or user profiles), and periodically checks for app updates via GitHub Releases every 24 hours without sending personal data. Those services may receive your IP address and normal request information, subject to their own policies.
 
 ### Content data and updates
 
-Public metadata such as titles, identifiers, descriptions, dates, thumbnails, and links may be stored in the data files. The videos themselves are not stored, and metadata may change when content changes on YouTube.
+Public metadata such as titles, identifiers, descriptions, dates, thumbnails, and links may be stored in the data files and are refreshed periodically within less than 30 days. The videos themselves are not stored, and metadata may change when content changes on YouTube.
 
 ### User and creator rights
 
@@ -66,4 +69,7 @@ You can remove local data by removing saved items or uninstalling the app. Creat
 
 ### Official links
 
-You can review the YouTube Terms of Service and Google Privacy Policy using the links at the bottom of this page.
+- YouTube Terms of Service: https://www.youtube.com/t/terms
+- Google Privacy Policy: https://policies.google.com/privacy
+
+Last updated: December 2026
