@@ -2,9 +2,9 @@
 
 ## العربية
 
-### ما هو كهف دروس؟
+### ما هو Kahf Droos؟
 
-كهف دروس تطبيق تعليمي غير ربحي ينظم الدروس العلمية والدعوية المنشورة على YouTube في واجهة سهلة البحث والمتابعة، مع إبقاء تشغيل الفيديو من خلال مشغل YouTube الرسمي.
+Kahf Droos تطبيق تعليمي غير ربحي ينظم الدروس العلمية والدعوية المنشورة على YouTube في واجهة سهلة البحث والمتابعة، مع إبقاء تشغيل الفيديو من خلال مشغل YouTube الرسمي.
 
 ### ما الفائدة لصانع المحتوى؟
 
@@ -29,6 +29,10 @@
 ### طلب إزالة قناة أو فيديو
 
 إذا كنت صاحب القناة أو ممثلًا مخولًا عنها وتريد إزالة القناة أو فيديو معين من فهرس التطبيق، أرسل رابط القناة أو الفيديو مع توضيح الطلب إلى البريد أدناه. سنراجع الطلب ونتخذ الإجراء المناسب.
+
+### تواصل معنا
+
+creators@kahfdroos.app
 
 ## English
 
@@ -59,3 +63,7 @@ Channel and video information can change on YouTube. If you find an incorrect ti
 ### Request removal of a channel or video
 
 If you own or are authorized to represent a channel and want it or a specific video removed from the app index, send the channel or video link and explain your request using the email below. We will review it and take appropriate action.
+
+### Contact us
+
+creators@kahfdroos.app
