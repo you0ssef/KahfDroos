@@ -219,19 +219,22 @@ async function updateVideos(channels, full = false) {
     const remoteChannel = remote.get(channel.id);
     if (!remoteChannel) continue;
     const localFile = path.join(paths.videosDir, `${channel.id}.json`);
+    const localReelsFile = path.join(paths.reelsDir, `${channel.id}.json`);
     const local = itemsFrom(localFile);
-    const knownIds = new Set(local.map((item) => item.id).filter(validId));
+    const localReels = itemsFrom(localReelsFile);
+    const combinedLocal = [...local, ...localReels];
+    const knownIds = new Set(combinedLocal.map((item) => item.id).filter(validId));
     const remoteCount = Number(remoteChannel.statistics?.videoCount || 0);
-    const needsFull = full || (remoteCount < local.length);
+    const needsFull = full || (remoteCount < combinedLocal.length);
     const fetched = await fetchUploadVideos(channel, needsFull ? new Set() : knownIds, needsFull);
-    if (!fetched.ok || (fetched.items.length === 0 && local.length > 0 && needsFull)) {
+    if (!fetched.ok || (fetched.items.length === 0 && combinedLocal.length > 0 && needsFull)) {
       errors.push(`Skipped empty video result for ${channel.id}`);
       continue;
     }
     let videos;
     if (needsFull) videos = fetched.items;
     else {
-      const byId = new Map(local.map((item) => [item.id, item]));
+      const byId = new Map(combinedLocal.map((item) => [item.id, item]));
       for (const item of fetched.items) byId.set(item.id, item);
       videos = [...byId.values()];
     }
@@ -239,9 +242,23 @@ async function updateVideos(channels, full = false) {
     const details = await videoDetails(idsToRefresh);
     videos = videos.map((item) => details.has(item.id) ? mergeVideo(item, details.get(item.id)) : item);
     videos.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
-    if (videos.length === 0 && local.length > 0) continue;
-    if (JSON.stringify(videos) !== JSON.stringify(local)) {
-      writeItems(localFile, videos);
+    if (videos.length === 0 && combinedLocal.length > 0) continue;
+
+    const shortsEnabled = Boolean(channel.shortsConfig?.enabled);
+    const maxShortSeconds = Number(channel.shortsConfig?.maxMinutes || 1) * 60;
+    const regularVideos = shortsEnabled
+      ? videos.filter((item) => !(typeof item.durationSeconds === 'number' && item.durationSeconds <= maxShortSeconds))
+      : videos;
+    const shortVideos = shortsEnabled
+      ? videos.filter((item) => typeof item.durationSeconds === 'number' && item.durationSeconds <= maxShortSeconds)
+      : [];
+
+    if (JSON.stringify(regularVideos) !== JSON.stringify(local)) {
+      writeItems(localFile, regularVideos);
+      count += 1;
+    }
+    if (shortVideos.length > 0 && JSON.stringify(shortVideos) !== JSON.stringify(localReels)) {
+      writeItems(localReelsFile, shortVideos);
       count += 1;
     }
     const index = updatedChannels.findIndex((item) => item.id === channel.id);
