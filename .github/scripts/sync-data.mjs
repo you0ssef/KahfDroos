@@ -19,8 +19,10 @@ const videoMetadataBatchLimit = 20;
 const paths = {
   channels: path.join(dataDir, 'c.json'),
   videosDir: path.join(dataDir, 'v'),
+  reelsDir: path.join(dataDir, 'r'),
   playlistsDir: path.join(dataDir, 'p'),
   videoIndex: path.join(dataDir, 'v', 'index.json'),
+  reelIndex: path.join(dataDir, 'r', 'index.json'),
   playlistIndex: path.join(dataDir, 'p', 'index.json'),
   homeVideos: path.join(dataDir, 'a', 'v.json'),
   standalone: path.join(dataDir, 'a', 'u.json'),
