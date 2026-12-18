@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add TOOL/youtube-fe-arch/d TOOL/youtube-fe-arch/github-action/.sync-state.json TOOL/youtube-fe-arch/github-action/logs
+          git add d .github/scripts/.sync-state.json .github/scripts/logs
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else

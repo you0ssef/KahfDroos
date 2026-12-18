@@ -424,20 +424,26 @@ async function main() {
   const runChannels = full || force('channels') || due(state.lastChannelsAt, oneWeek);
   const runPlaylists = full || force('playlists') || due(state.lastPlaylistsAt, twoDays);
 
+  console.log(`Starting sync: full=${full}, channels=${runChannels}, videos=${runVideos}, playlists=${runPlaylists}`);
+
   if (runChannels) {
+    console.log('-> Updating channels...');
     await updateChannels(channels);
     state.lastChannelsAt = now;
   }
   if (runVideos) {
+    console.log('-> Updating videos...');
     await updateVideos(readJson(paths.channels, channels), full);
     state.lastVideosAt = now;
   }
   if (runPlaylists) {
+    console.log('-> Updating playlists...');
     await updatePlaylists(readJson(paths.channels, channels), full);
     state.lastPlaylistsAt = now;
   }
   if (full) state.lastFullAt = now;
 
+  console.log('-> Rebuilding indexes...');
   rebuildIndexes();
   writeJson(statePath, state);
 
