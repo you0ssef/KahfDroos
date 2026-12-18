@@ -3,7 +3,9 @@ run-name: "Sync YouTube data${{ inputs.force_update && format(' ({0})', inputs.f
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    # Run twice hourly as a GitHub Actions schedule safety net. The sync script
+    # independently performs the video sync at most once per hour.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       force_update:
@@ -23,6 +25,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -44,6 +48,7 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "chore: sync YouTube data"
-            git pull --rebase
+            git fetch origin "${{ github.ref_name }}"
+            git rebase "origin/${{ github.ref_name }}"
             git push
           fi
