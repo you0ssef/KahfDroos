@@ -213,7 +213,10 @@ async function updateVideos(channels, full = false) {
   let updatedChannels = [...channels];
   let count = 0;
 
+  let vidIdx = 0;
   for (const channel of regular) {
+    vidIdx += 1;
+    console.log(`  [videos ${vidIdx}/${regular.length}] ${channel.title || channel.id}`);
     const remoteChannel = remote.get(channel.id);
     if (!remoteChannel) continue;
     const localFile = path.join(paths.videosDir, `${channel.id}.json`);
@@ -254,7 +257,11 @@ async function updateVideos(channels, full = false) {
 
 async function refreshExistingVideoMetadata(channels) {
   const references = [];
-  for (const channel of channels.filter((item) => !item.external)) {
+  const internalChannels = channels.filter((item) => !item.external);
+  let plIdx = 0;
+  for (const channel of internalChannels) {
+    plIdx += 1;
+    console.log(`  [playlists ${plIdx}/${internalChannels.length}] ${channel.title || channel.id}`);
     const file = path.join(paths.videosDir, `${channel.id}.json`);
     for (const item of itemsFrom(file)) if (validId(item.id)) references.push({ channelId: channel.id, id: item.id });
   }
@@ -328,7 +335,10 @@ async function fetchPlaylists(channelId) {
 
 async function updatePlaylists(channels, full = false) {
   let count = 0;
+  let chIdx = 0;
   for (const channel of channels) {
+    chIdx += 1;
+    console.log(`  [channels ${chIdx}/${channels.length}] ${channel.title || channel.id}`);
     const file = path.join(paths.playlistsDir, `${channel.id}.json`);
     const local = itemsFrom(file);
     const remoteItems = channel.external ? [] : await fetchPlaylists(channel.id);
