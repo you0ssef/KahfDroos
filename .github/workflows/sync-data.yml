@@ -1,4 +1,5 @@
 name: Sync YouTube data
+run-name: "Sync YouTube data${{ inputs.force_update && format(' ({0})', inputs.force_update) || '' }}"
 
 on:
   schedule:
