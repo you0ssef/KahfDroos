@@ -1,14 +1,15 @@
 <div align="center">
 
-  <img src="assets/images/icon.png" width="150" alt="Kahf Droos icon">
+  <img src="path/images/icon.png" width="150" alt="Kahf Droos icon">
 
 # Kahf Droos
 
 An app that brings Islamic lessons and YouTube channels together in one place.
 
-[![Download App](https://img.shields.io/badge/Download_App-GitHub_Releases-EFB7B7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/you0ssef/KahfDroos/releases)
-[![Android](https://img.shields.io/badge/Android-Available-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/you0ssef/KahfDroos/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-EFB7B7?style=for-the-badge&logo=android&logoColor=EFB7B7)](https://github.com/you0ssef/Kahf/releases)
 [![Latest Release](https://img.shields.io/github/v/release/you0ssef/KahfDroos?style=for-the-badge&color=EFB7B7&label=Latest%20Release)](https://github.com/you0ssef/KahfDroos/releases/latest)
+[![GitHub all releases](https://img.shields.io/github/downloads/you0ssef/KahfDroos/total?style=for-the-badge&color=EFB7B7&label=Downloads&logo=github&logoColor=EFB7B7)](https://github.com/you0ssef/KahfDroos/releases/)
+[![GitHub stars](https://img.shields.io/github/stars/you0ssef/KahfDroos?style=for-the-badge&color=F59E0B&label=Stars&logo=github&logoColor=F59E0B)](https://github.com/you0ssef/KahfDroos/stargazers)
 
 <div align="center">
 
@@ -65,17 +66,24 @@ Each channel has a dedicated space containing:
 - Short videos, when available.
 - Channel information.
 
----
+<br>
 
 <div align="center">
-
-| Home | Player | Library | Settings |
-|:---:|:---:|:---:|:---:|
-| [<img src="path/images/en/home.png" width="220" alt="Home">](path/images/en/home.png) | [<img src="path/images/en/player.png" width="220" alt="Player">](path/images/en/player.png) | [<img src="path/images/en/library.png" width="220" alt="Library">](path/images/en/library.png) | [<img src="path/images/en/settings.png" width="220" alt="Settings">](path/images/en/settings.png) |
-
+  <img src="path/images/ar/1.jpg" width="30%" />
+  <img src="path/images/ar/2.jpg" width="30%" />
+  <img src="path/images/ar/3.jpg" width="30%" />
+  <img src="path/images/ar/4.jpg" width="30%" />
+  <img src="path/images/ar/5.jpg" width="30%" />
+  <img src="path/images/ar/6.jpg" width="30%" />
+  <img src="path/images/ar/7.jpg" width="30%" />
+  <img src="path/images/ar/8.jpg" width="30%" />
+  <img src="path/images/ar/9.jpg" width="30%" />
+  <img src="path/images/ar/10.jpg" width="30%" />
+  <img src="path/images/ar/11.jpg" width="30%" />
+  <img src="path/images/ar/13.jpg" width="30%" />
 </div>
 
----
+<br>
 
 ## ⬇️ Download
 
