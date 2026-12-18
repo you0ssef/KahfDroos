@@ -1,14 +1,16 @@
 <div align="center">
 
-  <img src="assets/images/icon.png" width="150" alt="كهف دروس">
+  <img src="path/images/icon.png" width="150" alt="كهف دروس">
 
 # كهف دروس
 
 تطبيق يجمع دروس وقنوات يوتيوب الإسلامية في مكان واحد
 
-[![Download App](https://img.shields.io/badge/Download_App-GitHub_Releases-EFB7B7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/you0ssef/KahfDroos/releases)
-[![Android](https://img.shields.io/badge/Android-Available-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/you0ssef/KahfDroos/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-EFB7B7?style=for-the-badge&logo=android&logoColor=EFB7B7)](https://github.com/you0ssef/Kahf/releases)
 [![Latest Release](https://img.shields.io/github/v/release/you0ssef/KahfDroos?style=for-the-badge&color=EFB7B7&label=Latest%20Release)](https://github.com/you0ssef/KahfDroos/releases/latest)
+[![GitHub all releases](https://img.shields.io/github/downloads/you0ssef/KahfDroos/total?style=for-the-badge&color=EFB7B7&label=Downloads&logo=github&logoColor=EFB7B7)](https://github.com/you0ssef/KahfDroos/releases/)
+[![GitHub stars](https://img.shields.io/github/stars/you0ssef/KahfDroos?style=for-the-badge&color=F59E0B&label=Stars&logo=github&logoColor=F59E0B)](https://github.com/you0ssef/KahfDroos/stargazers)
+
 
 <div align="center">
 
@@ -64,17 +66,25 @@
 - المقاطع القصيرة إن كانت متاحة.
 - معلومات القناة.
 
----
+
+<br>
 
 <div align="center">
-
-| الرئيسية | المشغل | المكتبة | الإعدادات |
-|:---:|:---:|:---:|:---:|
-| [<img src="path/images/ar/home.png" width="220" alt="الرئيسية">](path/images/ar/home.png) | [<img src="path/images/ar/player.png" width="220" alt="المشغل">](path/images/ar/player.png) | [<img src="path/images/ar/library.png" width="220" alt="المكتبة">](path/images/ar/library.png) | [<img src="path/images/ar/settings.png" width="220" alt="الإعدادات">](path/images/ar/settings.png) |
-
+  <img src="path/images/ar/1.jpg" width="30%" />
+  <img src="path/images/ar/2.jpg" width="30%" />
+  <img src="path/images/ar/3.jpg" width="30%" />
+  <img src="path/images/ar/4.jpg" width="30%" />
+  <img src="path/images/ar/5.jpg" width="30%" />
+  <img src="path/images/ar/6.jpg" width="30%" />
+  <img src="path/images/ar/7.jpg" width="30%" />
+  <img src="path/images/ar/8.jpg" width="30%" />
+  <img src="path/images/ar/9.jpg" width="30%" />
+  <img src="path/images/ar/10.jpg" width="30%" />
+  <img src="path/images/ar/11.jpg" width="30%" />
+  <img src="path/images/ar/13.jpg" width="30%" />
 </div>
 
----
+<br>
 
 ## ⬇️ التحميل
 
@@ -95,9 +105,9 @@
 
 <div align="center">
 
-التطبيق يعرض محتوى يوتيوب ولا يستضيف ملفات الفيديو داخل مستودع التطبيق
+التطبيق يعرض محتوى يوتيوب ولا يستضيف ملفات الفيديو داخل مستودع التطبيق.
 
-للإبلاغ عن مشكلة أو اقتراحات.. افتح Issue أو تواصل معي
+للإبلاغ عن مشكلة أو اقتراحات.. افتح Issue أو تواصل معي.
 
 [سياسة الخصوصية](src/policy.md) &nbsp;·&nbsp; [صناع المحتوى](src/creators.md)
 
