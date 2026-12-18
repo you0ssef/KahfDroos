@@ -120,7 +120,6 @@ function videoFromPlaylistItem(item, channel) {
     thumbnail: item.snippet?.thumbnails?.high?.url || item.snippet?.thumbnails?.medium?.url || '',
     channelId: channel.id,
     channelTitle: channel.title,
-    url: `https://www.youtube.com/watch?v=${id}`,
   };
 }
 
@@ -431,7 +430,7 @@ async function main() {
   const now = new Date().toISOString();
   const full = force('full') || due(state.lastFullAt, twentySevenDays);
   const runVideos = full || force('videos') || due(state.lastVideosAt, oneHour);
-  const runChannels = full || force('channels') || due(state.lastChannelsAt, oneWeek);
+  const runChannels = full || force('channels') || due(state.lastChannelsAt, twoDays);
   const runPlaylists = full || force('playlists') || due(state.lastPlaylistsAt, twoDays);
 
   console.log(`Starting sync: full=${full}, channels=${runChannels}, videos=${runVideos}, playlists=${runPlaylists}`);
