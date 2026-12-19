@@ -109,7 +109,7 @@
 
 للإبلاغ عن مشكلة أو اقتراحات.. افتح Issue أو تواصل معي.
 
-[سياسة الخصوصية](src/policy.md) &nbsp;·&nbsp; [صناع المحتوى](src/creators.md)
+[سياسة الخصوصية](policy.md) &nbsp;·&nbsp; [صناع المحتوى](creators.md)
 
 </div>
 
