@@ -108,6 +108,6 @@ Kahf Droos displays YouTube content and does not host video files in the applica
 
 To report an issue or share suggestions, open an Issue or contact the project maintainer.
 
-[Privacy Policy](src/policy.md) &nbsp;·&nbsp; [Content Creators](src/creators.md)
+[Privacy Policy](policy.md) &nbsp;·&nbsp; [Content Creators](creators.md)
 
 </div>
