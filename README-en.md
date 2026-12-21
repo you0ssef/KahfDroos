@@ -8,8 +8,11 @@ An app that brings Islamic lessons and YouTube channels together in one place.
 
 [![Platform](https://img.shields.io/badge/Platform-Android-EFB7B7?style=for-the-badge&logo=android&logoColor=EFB7B7)](https://github.com/you0ssef/Kahf/releases)
 [![Latest Release](https://img.shields.io/github/v/release/you0ssef/KahfDroos?style=for-the-badge&color=EFB7B7&label=Latest%20Release)](https://github.com/you0ssef/KahfDroos/releases/latest)
+[![GitHub all releases](https://img.shields.io/github/downloads/you0ssef/KahfDroos/total?style=for-the-badge&color=EFB7B7&label=Downloads&logo=github&logoColor=EFB7B7)](https://github.com/you0ssef/KahfDroos/releases/)
 [![GitHub stars](https://img.shields.io/github/stars/you0ssef/KahfDroos?style=for-the-badge&color=F59E0B&label=Stars&logo=github&logoColor=F59E0B)](https://github.com/you0ssef/KahfDroos/stargazers)
-
+<br>
+<br>
+<a href='https://kahf-droos.ar.uptodown.com/android' title='تحميل Kahf Droos' ><img src='https://stc.utdstc.com/img/mediakit/download-gio-big.png' alt='تحميل Kahf Droos'></a>
 <div align="center">
 
 [العربية](README.md) &nbsp;|&nbsp; English
