@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { due, force as forceUpdateType, readJson, validId, writeItems, writeJson, itemsFrom, sleep, updateWeeklyHomeSections, mergeWeeklyVideosIntoHomeLookup } from './sync-utils.mjs';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.resolve(scriptDir, '..', '..', 'd');
@@ -24,6 +25,8 @@ const paths = {
   videoIndex: path.join(dataDir, 'v', 'index.json'),
   reelIndex: path.join(dataDir, 'r', 'index.json'),
   playlistIndex: path.join(dataDir, 'p', 'index.json'),
+  homeSections: path.join(dataDir, 'a', 's.json'),
+  homeSectionsDir: path.join(dataDir, 'a', 's'),
   homeVideos: path.join(dataDir, 'a', 'v.json'),
   standalone: path.join(dataDir, 'a', 'u.json'),
 };
@@ -43,37 +46,9 @@ const state = readJson(statePath, {
 const changed = { videos: 0, channels: 0, playlists: 0, full: false };
 const errors = [];
 
-function readJson(file, fallback) {
-  try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; }
-}
-
-function writeJson(file, value) {
-  fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, JSON.stringify(value), 'utf8');
-}
-
-function itemsFrom(file) {
-  const value = readJson(file, {});
-  return Array.isArray(value) ? value : (Array.isArray(value.items) ? value.items : []);
-}
-
-function writeItems(file, items) {
-  writeJson(file, { items });
-}
-
-function due(value, interval) {
-  return !value || Date.now() - new Date(value).getTime() >= interval;
-}
-
 function force(name) {
-  return process.env.FORCE_UPDATE === 'all' || process.env.FORCE_UPDATE === name;
+  return forceUpdateType(process.env.FORCE_UPDATE, name);
 }
-
-function validId(value) {
-  return typeof value === 'string' && value.trim().length > 0;
-}
-
-function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 
 async function request(endpoint, params) {
   let lastError;
@@ -417,10 +392,27 @@ function rebuildIndexes() {
   }
   writeJson(paths.playlistIndex, playlistIndex);
 
+  const weeklyCutoff = new Date();
+  weeklyCutoff.setHours(0, 0, 0, 0);
+  weeklyCutoff.setDate(weeklyCutoff.getDate() - 6);
+  const allIndexedVideos = videoIndex.flatMap((group) => group.items);
+  const weeklyVideoIds = allIndexedVideos
+    .filter((item) => item.date && new Date(item.date) >= weeklyCutoff)
+    .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))
+    .map((item) => item.id);
+  const homeSections = readJson(paths.homeSections, []);
+  const { sections: nextSections, updatedSections } = updateWeeklyHomeSections(homeSections, weeklyVideoIds);
+  if (updatedSections.length > 0) {
+    writeJson(paths.homeSections, nextSections);
+    for (const section of updatedSections) {
+      writeJson(path.join(paths.homeSectionsDir, `${section.id}.json`), section);
+    }
+  }
+
   const home = readJson(paths.homeVideos, []);
-  const allVideos = new Map();
-  for (const group of videoIndex) for (const item of group.items) allVideos.set(item.id, item);
-  if (Array.isArray(home)) writeJson(paths.homeVideos, home.map((group) => ({ ...group, items: (group.items || []).map((item) => allVideos.get(item.id) ? { ...item, ...allVideos.get(item.id) } : item) })));
+  if (Array.isArray(home)) {
+    writeJson(paths.homeVideos, mergeWeeklyVideosIntoHomeLookup(home, videoIndex, nextSections));
+  }
 }
 
 function reportPath(type, name) {
