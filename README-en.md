@@ -12,7 +12,7 @@ An app that brings Islamic lessons and YouTube channels together in one place.
 [![GitHub stars](https://img.shields.io/github/stars/you0ssef/KahfDroos?style=for-the-badge&color=F59E0B&label=Stars&logo=github&logoColor=F59E0B)](https://github.com/you0ssef/KahfDroos/stargazers)
 <br>
 <br>
-<a href='https://kahf-droos.ar.uptodown.com/android' title='تحميل Kahf Droos' ><img src='https://stc.utdstc.com/img/mediakit/download-gio-big.png' alt='تحميل Kahf Droos'></a>
+<a href='https://kahf-droos.en.uptodown.com/android' title='تحميل Kahf Droos' ><img src='https://stc.utdstc.com/img/mediakit/download-gio-big.png' alt='تحميل Kahf Droos'></a>
 <div align="center">
 
 [العربية](README.md) &nbsp;|&nbsp; English
