@@ -97,11 +97,6 @@ Open the releases page and download the latest available release:
 
 </div>
 
-### 📦 Before installing
-
-- Make sure the APK is suitable for your device.
-- Enable installation from trusted sources only when required.
-
 ---
 
 <div align="center">
